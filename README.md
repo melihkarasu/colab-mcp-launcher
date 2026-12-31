@@ -1,4 +1,4 @@
-# colab-mcp-launcher
+# colab-mcp-launcher (Skill)
 
 An agent skill that automates launching **HuggingFace models** or **GitHub projects** on a **Google Colab GPU** runtime via [`googlecolab/colab-mcp`](https://github.com/googlecolab/colab-mcp) and exposing web UIs or APIs through a temporary **Cloudflare Quick Tunnel** (`trycloudflare.com`).
 
@@ -33,7 +33,7 @@ Copy `SKILL.md` into your agent's global or workspace skills folder:
 
 - *"Run `https://huggingface.co/...` on Colab GPU and give me the tunnel URL."*
 - *"Deploy `https://github.com/<owner>/<repo>` on Colab with T4 GPU."*
-- *"`https://github.com/...` projesini colab'da GPU ile çalıştır ve erişim linkini paylaş."*
+- *"Run `https://github.com/...` on Colab."*
 
 ## Security Note
 
